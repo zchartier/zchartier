@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+🏫 I'm currently a second year bachelor student in chemistry and chemical engineering 🧪 :electron: at EPFL!
+📨 You can reach me at zoe.chartier@epfl.ch
+
 <!--
 **zchartier/zchartier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
